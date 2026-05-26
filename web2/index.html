@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel de Control - Exámenes de IA</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --primary-color: #004a99;
+      --bg-color: #f8f9fa;
+    }
+    body {
+      background-color: var(--bg-color);
+      color: #212529;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    header {
+      background-color: var(--primary-color);
+      color: white;
+      padding: 2rem 0;
+    }
+    .nav-custom {
+      background-color: white;
+      border-bottom: 1px solid #dee2e6;
+      padding: 0.5rem 0;
+    }
+    .nav-custom .nav-link {
+      font-weight: 600;
+      color: var(--primary-color);
+      padding: 0.5rem 1.5rem;
+    }
+    .nav-custom .nav-link:hover {
+      text-decoration: underline;
+    }
+    .nav-custom .nav-link.active {
+      color: #003366;
+      border-bottom: 2px solid var(--primary-color);
+    }
+    .card {
+      border: none;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .footer-ai {
+      background-color: #e9ecef;
+      padding: 2rem 0;
+      margin-top: auto;
+      border-top: 1px solid #dee2e6;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="text-center">
+    <div class="container">
+      <h1 class="display-4">Plataforma de Aprendizaje IA</h1>
+      <p class="lead">Explora el futuro de la tecnología con expertos</p>
+    </div>
+  </header>
+
+  <nav class="nav-custom sticky-top" aria-label="Navegación principal">
+    <div class="container">
+      <ul class="nav justify-content-center">
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="web1.html">Mi Perfil</a></li>
+        <li class="nav-item"><a class="nav-link" href="ejercicio1.html">Ejercicio 1</a></li>
+        <li class="nav-item"><a class="nav-link" href="ejercicio2.html">Ejercicio 2</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <div class="row g-4 justify-content-center mb-5">
+      <div class="col-md-10">
+        <div class="card p-4">
+          <h2 class="h3 text-primary">Bienvenido al curso de Inteligencia Artificial</h2>
+          <p class="fs-5">Nuestra plataforma ofrece una experiencia integral para dominar las herramientas de IA más modernas, con el apoyo de profesores especializados.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 p-3">
+          <div class="card-body">
+            <h3 class="h5 card-title">Mi Perfil</h3>
+            <p class="card-text text-secondary">Conoce a tu profesor, solicita clases personalizadas y gestiona tus mentorías.</p>
+            <a href="web1.html" class="btn btn-outline-primary w-100">Ver Perfil del Profesor</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 p-3 border-primary border-opacity-25">
+          <div class="card-body">
+            <h3 class="h5 card-title">Ejercicio 1: Fundamentos</h3>
+            <p class="card-text text-secondary">Valida tus conceptos básicos de IA con este examen rápido de 5 preguntas.</p>
+            <a href="ejercicio1.html" class="btn btn-primary w-100">Comenzar Nivel Básico</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 p-3 border-primary border-opacity-25">
+          <div class="card-body">
+            <h3 class="h5 card-title">Ejercicio 2: Feedback Avanzado</h3>
+            <p class="card-text text-secondary">Examen avanzado con corrección detallada sobre Deep Learning y arquitecturas modernas.</p>
+            <a href="ejercicio2.html" class="btn btn-primary w-100">Comenzar Nivel Avanzado</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer-ai text-center">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <div class="alert alert-info border-0 shadow-sm" role="note">
+            <p class="mb-0">Estos ejercicios y perfiles han sido <strong>armados con Inteligencia Artificial</strong> para garantizar una experiencia dinámica.</p>
+          </div>
+          <p class="text-muted small mt-3">&copy; 2026 Plataforma de Aprendizaje IA - Educación de calidad.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

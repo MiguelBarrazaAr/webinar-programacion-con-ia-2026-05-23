@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Examen Básico: Inteligencia Artificial</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --primary-color: #004a99;
+      --bg-color: #f8f9fa;
+    }
+    body {
+      background-color: var(--bg-color);
+      color: #212529;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    header {
+      background-color: var(--primary-color);
+      color: white;
+      padding: 2rem 0;
+    }
+    .nav-custom {
+      background-color: white;
+      border-bottom: 1px solid #dee2e6;
+      padding: 0.5rem 0;
+    }
+    .nav-custom .nav-link {
+      font-weight: 600;
+      color: var(--primary-color);
+      padding: 0.5rem 1.5rem;
+    }
+    .nav-custom .nav-link:hover {
+      text-decoration: underline;
+    }
+    .nav-custom .nav-link.active {
+      color: #003366;
+      border-bottom: 2px solid var(--primary-color);
+    }
+    fieldset {
+      border: 1px solid #dee2e6;
+      border-radius: 0.5rem;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      background-color: white;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+    legend {
+      float: none;
+      width: auto;
+      padding: 0 0.75rem;
+      font-weight: bold;
+      color: var(--primary-color);
+    }
+    .question-title {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-top: 0.5rem;
+      margin-bottom: 1rem;
+    }
+    .result-container {
+      margin-top: 2rem;
+      display: none;
+    }
+    .footer-ai {
+      background-color: #e9ecef;
+      padding: 2rem 0;
+      margin-top: auto;
+      border-top: 1px solid #dee2e6;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="text-center">
+    <div class="container">
+      <h1 class="display-4">Examen de Fundamentos de IA</h1>
+      <p class="lead">Valida tus conocimientos básicos</p>
+    </div>
+  </header>
+
+  <nav class="nav-custom sticky-top" aria-label="Navegación principal">
+    <div class="container">
+      <ul class="nav justify-content-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="web1.html">Mi Perfil</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="ejercicio1.html">Ejercicio 1</a></li>
+        <li class="nav-item"><a class="nav-link" href="ejercicio2.html">Ejercicio 2</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <p class="mb-4 text-secondary">Responde a las siguientes 5 preguntas. Cada respuesta correcta suma 2 puntos para una nota máxima de 10.</p>
+
+        <form id="quizForm">
+          
+          <fieldset>
+            <legend>Pregunta 1</legend>
+            <h2 class="question-title">¿Qué es la inteligencia artificial?</h2>
+            <div class="form-check mb-2">
+              <input class="form-check-input" type="radio" id="p1_o1" name="q1" value="0" required>
+              <label class="form-check-label" for="p1_o1">Un software diseñado exclusivamente para reemplazar el hardware.</label>
+            </div>
+            <div class="form-check mb-2">
+              <input class="form-check-input" type="radio" id="p1_o2" name="q1" value="2">
+              <label class="form-check-label" for="p1_o2">Sistemas que imitan la inteligencia humana para realizar tareas.</label>
+            </div>
+            <div class="form-check mb-2">
+              <input class="form-check-input" type="radio" id="p1_o3" name="q1" value="0">
+              <label class="form-check-label" for="p1_o3">Cualquier programa informático matemático básico.</label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Pregunta 2</legend>
+            <h2 class="question-title">¿Qué es un modelo en IA?</h2>
+            <div class="form-check mb-2">
+              <input class="form-check-input" type="radio" id="p2_o1" name="q2" value="2" required>
+              <label class="form-check-label" for="p2_o1">Representación matemática entrenada con datos para hacer predicciones.</label>
+            </div>
+            <div class="form-check mb-2">
+              <input class="form-check-input" type="radio" id="p2_o2" name="q2" value="0">
+              <label class="form-check-label" for="p2_o2">El diseño físico de un robot inteligente.</label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Pregunta 3</legend>
+            <h2 class="question-title">¿Qué es un modelo Open Source?</h2>
+            <div class="form-check mb-2">
+              <input class="form-check-input" type="radio" id="p3_o1" name="q3" value="0" required>
+              <label class="form-check-label" for="p3_o1">Modelos privados y comerciales.</label>
+            </div>
+            <div class="form-check mb-2">
+              <input class="form-check-input" type="radio" id="p3_o2" name="q3" value="2">
+              <label class="form-check-label" for="p3_o2">Modelos cuyos recursos se comparten públicamente.</label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Pregunta 4</legend>
+            <h2 class="question-title">¿Qué es Machine Learning?</h2>
+            <div class="form-check mb-2">
+              <input class="form-check-input" type="radio" id="p4_o1" name="q4" value="0" required>
+              <label class="form-check-label" for="p4_o1">Ensamblar componentes de un servidor.</label>
+            </div>
+            <div class="form-check mb-2">
+              <input class="form-check-input" type="radio" id="p4_o2" name="q4" value="2">
+              <label class="form-check-label" for="p4_o2">Rama de la IA que permite a las computadoras aprender de los datos.</label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Pregunta 5</legend>
+            <h2 class="question-title">¿Qué es NLP?</h2>
+            <div class="form-check mb-2">
+              <input class="form-check-input" type="radio" id="p5_o1" name="q5" value="2" required>
+              <label class="form-check-label" for="p5_o1">Interacción entre computadoras y lenguajes humanos.</label>
+            </div>
+            <div class="form-check mb-2">
+              <input class="form-check-input" type="radio" id="p5_o2" name="q5" value="0">
+              <label class="form-check-label" for="p5_o2">Un compilador de código binario.</label>
+            </div>
+          </fieldset>
+
+          <button type="submit" class="btn btn-primary btn-lg w-100 mt-3 shadow">Evaluar respuestas</button>
+        </form>
+
+        <div id="result" class="result-container alert alert-success shadow-sm" aria-live="assertive" role="alert" tabindex="-1"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer-ai text-center">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <div class="alert alert-info border-0 shadow-sm" role="note">
+            <p class="mb-0">Estos ejercicios han sido <strong>armados con Inteligencia Artificial</strong> para tu aprendizaje.</p>
+          </div>
+          <p class="text-muted small mt-3">&copy; 2026 Plataforma de Aprendizaje IA.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById('quizForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+      let totalScore = 0;
+      const formData = new FormData(this);
+      for (let value of formData.values()) { totalScore += parseInt(value, 10); }
+      const resultDiv = document.getElementById('result');
+      resultDiv.innerHTML = '<h2 class="h4 text-center">Resultado de la evaluación</h2><p class="mb-0 fs-5 text-center">Tu nota es: <strong>' + totalScore + ' de 10</strong>.</p>';
+      resultDiv.style.display = 'block';
+      resultDiv.focus();
+    });
+  </script>
+</body>
+</html>

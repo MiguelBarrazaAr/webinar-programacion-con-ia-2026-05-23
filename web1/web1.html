@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miguel Barraza | Músico y Sesionista</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #d4af37;
+            --text: #333;
+            --bg: #f4f4f4;
+            --white: #ffffff;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            color: var(--text);
+            background-color: var(--bg);
+        }
+        header {
+            background: var(--primary);
+            color: var(--white);
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+        header h1 { margin: 0; font-size: 2.5rem; }
+        header p { margin: 0.5rem 0 0; font-weight: 300; letter-spacing: 1px; }
+        
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        
+        section {
+            background: var(--white);
+            margin-bottom: 2rem;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        h2 {
+            color: var(--primary);
+            border-bottom: 2px solid var(--secondary);
+            padding-bottom: 0.5rem;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+        
+        @media (max-width: 600px) {
+            .grid { grid-template-columns: 1fr; }
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: var(--primary);
+            color: var(--white);
+            padding: 0.8rem 1.5rem;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 1rem;
+            font-weight: bold;
+        }
+        .cta-button:hover {
+            background: var(--secondary);
+            color: var(--primary);
+        }
+        
+        ul { padding-left: 1.2rem; }
+        footer { text-align: center; padding: 2rem; color: #777; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Miguel Barraza</h1>
+    <p>Músico | Pianista | Sesionista | Transcriptor</p>
+</header>
+
+<div class="container">
+    <section id="sobre-mi">
+        <h2>Carta de Presentación</h2>
+        <p>Hola, soy Miguel Barraza. Mi vida profesional gira en torno al piano y la creación musical técnica. Como músico integral, combino la interpretación académica con la versatilidad necesaria para el trabajo en vivo y el soporte pedagógico.</p>
+        <p>Ofrezco un servicio basado en la precisión, ya sea frente a un teclado, escribiendo una partitura compleja o guiando a nuevos estudiantes en su camino con el instrumento.</p>
+    </section>
+
+    <div class="grid">
+        <section id="clases">
+            <h2>Clases de Piano</h2>
+            <p>Formación personalizada adaptada a tu nivel y objetivos. No solo aprendemos a tocar, sino a entender la música.</p>
+            <ul>
+                <li>Técnica pianística y postura.</li>
+                <li>Lectura de partituras y teoría aplicada.</li>
+                <li>Repertorio clásico y popular.</li>
+                <li>Clases presenciales y virtuales.</li>
+            </ul>
+            <a href="mailto:tuemail@ejemplo.com?subject=Consulta por Clases de Piano" class="cta-button">Comenzar a estudiar</a>
+        </section>
+
+        <section id="sesionista">
+            <h2>Músico Sesionista</h2>
+            <p>Disponible para bandas, solistas y proyectos de estudio que busquen un pianista sólido y con criterio estético.</p>
+            <ul>
+                <li>Arreglos de teclado y sintetizadores.</li>
+                <li>Transcripción y copia de partituras (Sibelius/Finale).</li>
+                <li>Grabación de pianos remota o en estudio.</li>
+                <li>Ensayos y presentaciones en vivo.</li>
+            </ul>
+            <a href="mailto:tuemail@ejemplo.com?subject=Propuesta de Sesión / Banda" class="cta-button">Contratar para proyecto</a>
+        </section>
+    </div>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>¿Tienes un proyecto en mente o quieres empezar tus clases? Hablemos.</p>
+        <p><strong>Email:</strong> miguel.barraza@ejemplo.com</p>
+        <p><strong>Ubicación:</strong> Buenos Aires, Argentina</p>
+    </section>
+</div>
+
+<footer>
+    <p>&copy; 2026 Miguel Barraza - Músico Profesional</p>
+</footer>
+
+</body>
+</html>

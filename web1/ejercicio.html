@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Examen Interactivo: Inteligencia Artificial</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 20px;
+      max-width: 800px;
+      color: #333;
+    }
+    h1 {
+      color: #0056b3;
+    }
+    fieldset {
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      margin-bottom: 20px;
+      padding: 15px;
+    }
+    legend {
+      font-weight: bold;
+      padding: 0 10px;
+      font-size: 1.1em;
+    }
+    .option {
+      margin: 10px 0;
+    }
+    label {
+      cursor: pointer;
+    }
+    button {
+      background-color: #0056b3;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 1em;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #004085;
+    }
+    .result-container {
+      margin-top: 25px;
+      padding: 15px;
+      border-radius: 5px;
+      display: none;
+    }
+    .success {
+      background-color: #d4edda;
+      color: #155724;
+      border: 1px solid #c3e6cb;
+    }
+    .info {
+      background-color: #e2e3e5;
+      color: #383d41;
+      border: 1px solid #d6d8db;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Examen de Inteligencia Artificial</h1>
+  <p>Responde a las siguientes 5 preguntas. Cada respuesta correcta suma 2 puntos para una nota máxima de 10.</p>
+
+  <form id="quizForm">
+
+    <fieldset>
+      <legend>Pregunta 1: ¿Qué es la inteligencia artificial?</legend>
+      <div class="option">
+        <input type="radio" id="p1_o1" name="q1" value="0" required>
+        <label id="lbl_p1_o1" for="p1_o1">Un software diseñado exclusivamente para reemplazar el hardware de las computadoras.</label>
+      </div>
+      <div class="option">
+        <input type="radio" id="p1_o2" name="q1" value="2">
+        <label id="lbl_p1_o2" for="p1_o2">Sistemas o máquinas que imitan la inteligencia humana para realizar tareas y pueden mejorar iterativamente.</label>
+      </div>
+      <div class="option">
+        <input type="radio" id="p1_o3" name="q1" value="0">
+        <label id="lbl_p1_o3" for="p1_o3">Cualquier programa informático que realiza operaciones matemáticas básicas.</label>
+      </div>
+      <div class="option">
+        <input type="radio" id="p1_o4" name="q1" value="0">
+        <label id="lbl_p1_o4" for="p1_o4">Una base de datos que almacena información histórica de internet.</label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Pregunta 2: ¿Qué es un modelo en inteligencia artificial?</legend>
+      <div class="option">
+        <input type="radio" id="p2_o1" name="q2" value="2" required>
+        <label id="lbl_p2_o1" for="p2_o1">Una representación matemática entrenada con datos para reconocer patrones y hacer predicciones o decisiones.</label>
+      </div>
+      <div class="option">
+        <input type="radio" id="p2_o2" name="q2" value="0">
+        <label id="lbl_p2_o2" for="p2_o2">El diseño físico o carcasa exterior de un robot inteligente.</label>
+      </div>
+      <div class="option">
+        <input type="radio" id="p2_o3" name="q2" value="0">
+        <label id="lbl_p2_o3" for="p2_o3">Un estándar estricto de programación que no permite modificaciones.</label>
+      </div>
+      <div class="option">
+        <input type="radio" id="p2_o4" name="q2" value="0">
+        <label id="lbl_p2_o4" for="p2_o4">Un usuario de prueba que valida si el sistema funciona correctamente.</label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Pregunta 3: ¿Cuáles de los siguientes se consideran modelos Open Source (Código Abierto)?</legend>
+      <div class="option">
+        <input type="radio" id="p3_o1" name="q3" value="0" required>
+        <label id="lbl_p3_o1" for="p3_o1">Modelos cuyos pesos y código son estrictamente privados y comerciales.</label>
+      </div>
+      <div class="option">
+        <input type="radio" id="p3_o2" name="q3" value="0">
+        <label id="lbl_p3_o2" for="p3_o2">Modelos antiguos que ya no reciben soporte ni actualizaciones de ninguna comunidad.</label>
+      </div>
+      <div class="option">
+        <input type="radio" id="p3_o3" name="q3" value="2">
+        <label id="lbl_p3_o3" for="p3_o3">Modelos como Llama de Meta o Mistral, cuyos recursos se comparten públicamente para su uso y modificación.</label>
+      </div>
+      <div class="option">
+        <input type="radio" id="p3_o4" name="q3" value="0">
+        <label id="lbl_p3_o4" for="p3_o4">Aquellos que solo funcionan si el usuario no tiene conexión a internet.</label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Pregunta 4: ¿Qué significa el término "Machine Learning" o Aprendizaje Automático?</legend>
+      <div class="option">
+        <input type="radio" id="p4_o1" name="q4" value="0" required>
+        <label id="lbl_p4_o1" for="p4_o1">La acción física de ensamblar los componentes de un servidor.</label>
+      </div>
+      <div class="option">
+        <input type="radio" id="p4_o2" name="q4" value="0">
+        <label id="lbl_p4_o2" for="p4_o2">Escribir todas las reglas lógicas manualmente paso a paso mediante código estructurado.</label>
+      </div>
+      <div class="option">
+        <input type="radio" id="p4_o3" name="q4" value="0">
+        <label id="lbl_p4_o3" for="p4_o3">Un sistema de almacenamiento de archivos en la nube de alta velocidad.</label>
+      </div>
+      <div class="option">
+        <input type="radio" id="p4_o4" name="q4" value="2">
+        <label id="lbl_p4_o4" for="p4_o4">Una rama de la IA que permite a las computadoras aprender de los datos sin ser programadas explícitamente.</label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Pregunta 5: ¿Qué es el procesamiento del lenguaje natural (PLN o NLP)?</legend>
+      <div class="option">
+        <input type="radio" id="p5_o1" name="q5" value="2" required>
+        <label id="lbl_p5_o1" for="p5_o1">El campo de la IA que se ocupa de la interacción entre las computadoras y los lenguajes humanos.</label>
+      </div>
+      <div class="option">
+        <input type="radio" id="p5_o2" name="q5" value="0">
+        <label id="lbl_p5_o2" for="p5_o2">Un compilador que transforma código de alto nivel a lenguaje de máquina binario.</label>
+      </div>
+      <div class="option">
+        <input type="radio" id="p5_o3" name="q5" value="0">
+        <label id="lbl_p5_o3" for="p5_o3">Un software para traducir exclusivamente lenguajes de programación antiguos.</label>
+      </div>
+      <div class="option">
+        <input type="radio" id="p5_o4" name="q5" value="0">
+        <label id="lbl_p5_o4" for="p5_o4">El análisis de ruidos de fondo en grabaciones de audio analógicas.</label>
+      </div>
+    </fieldset>
+
+    <button type="submit" id="btnEvaluate">Evaluar respuestas</button>
+
+  </form>
+
+  <div id="result" class="result-container" aria-live="assertive" role="alert" tabindex="-1"></div>
+
+  <script>
+    document.getElementById('quizForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+
+      let totalScore = 0;
+      const formData = new FormData(this);
+
+      for (let value of formData.values()) {
+        totalScore += parseInt(value, 10);
+      }
+
+      const resultDiv = document.getElementById('result');
+      resultDiv.className = 'result-container success';
+      resultDiv.innerHTML = '<h2>Resultado de la evaluación</h2><p>Tu nota es: <strong>' + totalScore + ' de 10</strong>.</p>';
+      resultDiv.style.display = 'block';
+
+      // Mueve el foco al resultado para asegurar que los lectores de pantalla comiencen la lectura inmediatamente.
+      resultDiv.focus();
+    });
+  </script>
+
+</body>
+</html>
